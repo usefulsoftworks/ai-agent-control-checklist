@@ -53,13 +53,13 @@ For the full version, see [`checklist.md`](checklist.md).
 
 ## Contents
 
-| File | What it covers |
-|------|---------------|
-| [`checklist.md`](checklist.md) | Full session checklist organized by phase |
-| [`failure-modes.md`](failure-modes.md) | Common ways agent-assisted development goes wrong |
-| [`worktrees-vs-control.md`](worktrees-vs-control.md) | What worktrees solve and what they do not |
-| [`sample-agent-review-log.md`](sample-agent-review-log.md) | Example format for tracking agent work across sessions |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute |
+| File                                                         | What it covers                                         |
+| ------------------------------------------------------------ | ------------------------------------------------------ |
+| [`checklist.md`](./checklist.md)                             | Full session checklist organized by phase              |
+| [`failure-modes.md`](./failure-modes.md)                     | Common ways agent-assisted development goes wrong      |
+| [`worktrees-vs-control.md`](./worktrees-vs-control.md)       | What worktrees solve and what they do not              |
+| [`sample-agent-review-log.md`](./sample-agent-review-log.md) | Example format for tracking agent work across sessions |
+| [`CONTRIBUTING.md`](./CONTRIBUTING.md)                       | How to contribute                                      |
 
 ---
 
@@ -73,7 +73,7 @@ This checklist is not a framework. It is a collection of practical controls that
 
 ## Related
 
-This checklist is maintained by Useful Softworks. We are also building AgentLeash, a local-first control layer for builders using AI coding agents. Private beta applications are open at https://agentleash.dev/
+This checklist is maintained by Useful Softworks. We are also exploring AgentLeash, a local-first control layer for builders using AI coding agents. Private beta applications are open at https://agentleash.dev/
 
 AgentLeash is a product of Useful Softworks, a software brand operated by Chain Bridge Labs LLC.
 
