@@ -71,14 +71,6 @@ This checklist is not a framework. It is a collection of practical controls that
 
 ---
 
-## Related
-
-This checklist is maintained by Useful Softworks. We are also exploring AgentLeash, a local-first control layer for builders using AI coding agents. Private beta applications are open at https://agentleash.dev/
-
-AgentLeash is a product of Useful Softworks, a software brand operated by Chain Bridge Labs LLC.
-
----
-
 ## Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md). Pull requests are welcome for new failure modes, improved checklist items, and tool-specific notes.
